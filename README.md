@@ -19,5 +19,13 @@ cd finance          # or vendorsystem
 Set database settings in each project's `src/main/resources/application.properties`
 (or as environment variables) before running.
 
-`backend/` reads its database password from the `DB_PASSWORD` environment variable
-(PowerShell: `$env:DB_PASSWORD = "..."`; Docker: `docker run -e DB_PASSWORD=... backend`).
+## Secrets come from environment variables
+No passwords or keys are stored in this repo. Set these before running:
+
+| Project | Variables |
+|---|---|
+| `backend/` | `DB_PASSWORD` (Supabase/PostgreSQL), `JWT_SECRET` (at least 64 characters) |
+| `finance/` | `DB_PASSWORD` (MySQL) |
+| `vendorsystem/` | `DB_PASSWORD` if you enable one of the PostgreSQL blocks in `application.properties` |
+
+PowerShell: `$env:DB_PASSWORD = "..."` · Docker: `docker run -e DB_PASSWORD=... -e JWT_SECRET=... backend`
