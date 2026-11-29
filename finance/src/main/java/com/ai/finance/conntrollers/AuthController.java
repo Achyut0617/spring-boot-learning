@@ -5,6 +5,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import com.ai.finance.dto.AuthResponse;
 import com.ai.finance.dto.LoginRequest;
 import com.ai.finance.dto.RegisterRequest;
 import com.ai.finance.services.AuthService;
