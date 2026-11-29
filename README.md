@@ -18,3 +18,6 @@ cd finance          # or vendorsystem
 
 Set database settings in each project's `src/main/resources/application.properties`
 (or as environment variables) before running.
+
+`backend/` reads its database password from the `DB_PASSWORD` environment variable
+(PowerShell: `$env:DB_PASSWORD = "..."`; Docker: `docker run -e DB_PASSWORD=... backend`).
